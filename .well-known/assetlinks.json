@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.crystalizentertainment.balikekmekreis",
+      "sha256_cert_fingerprints": [
+        "9A:A0:84:E9:2A:6F:2D:D0:13:6D:F4:DC:26:41:CB:07:BF:79:9E:54:78:AE:F3:8A:F8:22:E9:F1:57:2A:DB:FE"
+      ]
+    }
+  }
+]
